@@ -1,0 +1,3 @@
+Welcome to the initmind wiki!
+
+I want to be a professional in this project. So far I have no great success in AI field but I see a great potential in this field and I want to be AIier. I am wonder that Facebook CEO want to build a system like a Jarvis as you seen in "Iron Man". I am quite sure this Idea is totally workable. First thing come into mind is that this system should be write in web based technology and I will suggest JavaScript.
